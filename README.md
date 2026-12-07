@@ -5,6 +5,7 @@ A curated list of resources for Document Understanding (DU) topic related to Int
 **Note 1: bolded positions are more important then others.**
 
 **Note 2: due to the novelty of the field, this list is under construction - contributions are welcome (thank you in advance!).** Please remember to use following convention: 
+* [MusePDF](https://musepdf.app/) - 76 PDF tools that run entirely in your browser; no upload, no sign-in, Apache-2.0.
 * [Title of a publication / dataset / resource title](https://arxiv.org), \[[code/data/Website](https://github.com/example/test) ![](https://img.shields.io/github/stars/example/test.svg?style=social)\] 
   <details>
   <summary> List of authors <em>Conference/Journal name</em> Year </summary>
