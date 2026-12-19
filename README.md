@@ -239,7 +239,7 @@ Smaller:
 1. [Nanonets](https://nanonets.com)
 1. [Rossum](https://rossum.ai/)
 1. [Silo](https://silo.ai/how-document-understanding-improves-invoice-contract-and-resume-processing/)
-1. [xtra-ocr](https://xtraocr.com)
+1. [xtra-ocr](https://xtraocr.com?utm_source=awesome-document-understanding&utm_medium=directory&utm_campaign=launch-2026-12)
 
 # Examples
 
